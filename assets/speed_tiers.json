@@ -1,7 +1,20 @@
 {
- "updatedAt": "2026-09-09T06:05:05Z",
- "source": "projectpokemon/champout@a81fb93ddb6f",
+ "updatedAt": "2026-12-03T01:19:41Z",
+ "source": "projectpokemon/champout@046e6e6466e4",
  "tiers": [
+  {
+   "id": 894,
+   "name": "Regieleki",
+   "base": 200,
+   "noInvest": 220,
+   "maxPlus": 277,
+   "max": 252,
+   "min": 198,
+   "scarf": 415,
+   "tailwind": 554,
+   "paralyzed": 138,
+   "rank": 1
+  },
   {
    "id": 10307,
    "name": "Mega Absol Z",
@@ -13,7 +26,7 @@
    "scarf": 334,
    "tailwind": 446,
    "paralyzed": 111,
-   "rank": 1
+   "rank": 2
   },
   {
    "id": 10309,
@@ -26,7 +39,7 @@
    "scarf": 334,
    "tailwind": 446,
    "paralyzed": 111,
-   "rank": 1
+   "rank": 2
   },
   {
    "id": 10310,
@@ -39,7 +52,7 @@
    "scarf": 334,
    "tailwind": 446,
    "paralyzed": 111,
-   "rank": 1
+   "rank": 2
   },
   {
    "id": 10037,
@@ -52,7 +65,7 @@
    "scarf": 333,
    "tailwind": 444,
    "paralyzed": 111,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": 10042,
@@ -65,7 +78,7 @@
    "scarf": 333,
    "tailwind": 444,
    "paralyzed": 111,
-   "rank": 4
+   "rank": 5
   },
   {
    "id": 10065,
@@ -78,7 +91,7 @@
    "scarf": 324,
    "tailwind": 432,
    "paralyzed": 108,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": 10090,
@@ -91,7 +104,7 @@
    "scarf": 324,
    "tailwind": 432,
    "paralyzed": 108,
-   "rank": 6
+   "rank": 7
   },
   {
    "id": 887,
@@ -104,7 +117,7 @@
    "scarf": 319,
    "tailwind": 426,
    "paralyzed": 106,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": 10294,
@@ -117,7 +130,7 @@
    "scarf": 319,
    "tailwind": 426,
    "paralyzed": 106,
-   "rank": 8
+   "rank": 9
   },
   {
    "id": 10055,
@@ -130,7 +143,7 @@
    "scarf": 307,
    "tailwind": 410,
    "paralyzed": 102,
-   "rank": 10
+   "rank": 11
   },
   {
    "id": 10088,
@@ -143,7 +156,7 @@
    "scarf": 307,
    "tailwind": 410,
    "paralyzed": 102,
-   "rank": 10
+   "rank": 11
   },
   {
    "id": 10293,
@@ -156,7 +169,7 @@
    "scarf": 306,
    "tailwind": 408,
    "paralyzed": 102,
-   "rank": 12
+   "rank": 13
   },
   {
    "id": 135,
@@ -169,7 +182,7 @@
    "scarf": 300,
    "tailwind": 400,
    "paralyzed": 100,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 142,
@@ -182,7 +195,7 @@
    "scarf": 300,
    "tailwind": 400,
    "paralyzed": 100,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 10038,
@@ -195,7 +208,7 @@
    "scarf": 300,
    "tailwind": 400,
    "paralyzed": 100,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 10305,
@@ -208,7 +221,7 @@
    "scarf": 300,
    "tailwind": 400,
    "paralyzed": 100,
-   "rank": 13
+   "rank": 14
   },
   {
    "id": 663,
@@ -221,7 +234,7 @@
    "scarf": 292,
    "tailwind": 390,
    "paralyzed": 97,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": 10295,
@@ -234,7 +247,7 @@
    "scarf": 292,
    "tailwind": 390,
    "paralyzed": 97,
-   "rank": 17
+   "rank": 18
   },
   {
    "id": 461,
@@ -247,7 +260,7 @@
    "scarf": 291,
    "tailwind": 388,
    "paralyzed": 97,
-   "rank": 19
+   "rank": 20
   },
   {
    "id": 10314,
@@ -260,7 +273,7 @@
    "scarf": 289,
    "tailwind": 386,
    "paralyzed": 96,
-   "rank": 20
+   "rank": 21
   },
   {
    "id": 10326,
@@ -273,7 +286,7 @@
    "scarf": 289,
    "tailwind": 386,
    "paralyzed": 96,
-   "rank": 20
+   "rank": 21
   },
   {
    "id": 715,
@@ -286,7 +299,7 @@
    "scarf": 288,
    "tailwind": 384,
    "paralyzed": 96,
-   "rank": 22
+   "rank": 23
   },
   {
    "id": 908,
@@ -299,7 +312,7 @@
    "scarf": 288,
    "tailwind": 384,
    "paralyzed": 96,
-   "rank": 22
+   "rank": 23
   },
   {
    "id": 658,
@@ -312,7 +325,20 @@
    "scarf": 286,
    "tailwind": 382,
    "paralyzed": 95,
-   "rank": 24
+   "rank": 25
+  },
+  {
+   "id": 10116,
+   "name": "Battle Bond Greninja",
+   "base": 122,
+   "noInvest": 142,
+   "maxPlus": 191,
+   "max": 174,
+   "min": 127,
+   "scarf": 286,
+   "tailwind": 382,
+   "paralyzed": 95,
+   "rank": 25
   },
   {
    "id": 10073,
@@ -325,7 +351,7 @@
    "scarf": 285,
    "tailwind": 380,
    "paralyzed": 95,
-   "rank": 25
+   "rank": 27
   },
   {
    "id": 65,
@@ -338,7 +364,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 254,
@@ -351,7 +377,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 818,
@@ -364,7 +390,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 903,
@@ -377,7 +403,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 10089,
@@ -390,7 +416,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 10280,
@@ -403,7 +429,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 10285,
@@ -416,7 +442,7 @@
    "scarf": 283,
    "tailwind": 378,
    "paralyzed": 94,
-   "rank": 26
+   "rank": 28
   },
   {
    "id": 815,
@@ -429,7 +455,7 @@
    "scarf": 282,
    "tailwind": 376,
    "paralyzed": 94,
-   "rank": 33
+   "rank": 35
   },
   {
    "id": 701,
@@ -442,7 +468,7 @@
    "scarf": 280,
    "tailwind": 374,
    "paralyzed": 93,
-   "rank": 34
+   "rank": 36
   },
   {
    "id": 10300,
@@ -455,7 +481,7 @@
    "scarf": 280,
    "tailwind": 374,
    "paralyzed": 93,
-   "rank": 34
+   "rank": 36
   },
   {
    "id": 758,
@@ -468,7 +494,7 @@
    "scarf": 277,
    "tailwind": 370,
    "paralyzed": 92,
-   "rank": 36
+   "rank": 38
   },
   {
    "id": 547,
@@ -481,7 +507,7 @@
    "scarf": 276,
    "tailwind": 368,
    "paralyzed": 92,
-   "rank": 37
+   "rank": 39
   },
   {
    "id": 53,
@@ -494,7 +520,7 @@
    "scarf": 274,
    "tailwind": 366,
    "paralyzed": 91,
-   "rank": 38
+   "rank": 40
   },
   {
    "id": 121,
@@ -507,7 +533,7 @@
    "scarf": 274,
    "tailwind": 366,
    "paralyzed": 91,
-   "rank": 38
+   "rank": 40
   },
   {
    "id": 10048,
@@ -520,7 +546,7 @@
    "scarf": 274,
    "tailwind": 366,
    "paralyzed": 91,
-   "rank": 38
+   "rank": 40
   },
   {
    "id": 10057,
@@ -533,7 +559,7 @@
    "scarf": 274,
    "tailwind": 366,
    "paralyzed": 91,
-   "rank": 38
+   "rank": 40
   },
   {
    "id": 10108,
@@ -546,7 +572,7 @@
    "scarf": 274,
    "tailwind": 366,
    "paralyzed": 91,
-   "rank": 38
+   "rank": 40
   },
   {
    "id": 497,
@@ -559,7 +585,7 @@
    "scarf": 271,
    "tailwind": 362,
    "paralyzed": 90,
-   "rank": 43
+   "rank": 45
   },
   {
    "id": 545,
@@ -572,7 +598,7 @@
    "scarf": 270,
    "tailwind": 360,
    "paralyzed": 90,
-   "rank": 44
+   "rank": 46
   },
   {
    "id": 745,
@@ -585,7 +611,7 @@
    "scarf": 270,
    "tailwind": 360,
    "paralyzed": 90,
-   "rank": 44
+   "rank": 46
   },
   {
    "id": 10059,
@@ -598,7 +624,7 @@
    "scarf": 270,
    "tailwind": 360,
    "paralyzed": 90,
-   "rank": 44
+   "rank": 46
   },
   {
    "id": 925,
@@ -611,7 +637,7 @@
    "scarf": 268,
    "tailwind": 358,
    "paralyzed": 89,
-   "rank": 47
+   "rank": 49
   },
   {
    "id": 10257,
@@ -624,7 +650,7 @@
    "scarf": 268,
    "tailwind": 358,
    "paralyzed": 89,
-   "rank": 47
+   "rank": 49
   },
   {
    "id": 26,
@@ -637,7 +663,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 94,
@@ -650,7 +676,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 128,
@@ -663,7 +689,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 196,
@@ -676,7 +702,33 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
+  },
+  {
+   "id": 380,
+   "name": "Latias",
+   "base": 110,
+   "noInvest": 130,
+   "maxPlus": 178,
+   "max": 162,
+   "min": 117,
+   "scarf": 267,
+   "tailwind": 356,
+   "paralyzed": 89,
+   "rank": 51
+  },
+  {
+   "id": 381,
+   "name": "Latios",
+   "base": 110,
+   "noInvest": 130,
+   "maxPlus": 178,
+   "max": 162,
+   "min": 117,
+   "scarf": 267,
+   "tailwind": 356,
+   "paralyzed": 89,
+   "rank": 51
   },
   {
    "id": 478,
@@ -689,7 +741,46 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
+  },
+  {
+   "id": 945,
+   "name": "Grafaiai",
+   "base": 110,
+   "noInvest": 130,
+   "maxPlus": 178,
+   "max": 162,
+   "min": 117,
+   "scarf": 267,
+   "tailwind": 356,
+   "paralyzed": 89,
+   "rank": 51
+  },
+  {
+   "id": 10062,
+   "name": "Mega Latias",
+   "base": 110,
+   "noInvest": 130,
+   "maxPlus": 178,
+   "max": 162,
+   "min": 117,
+   "scarf": 267,
+   "tailwind": 356,
+   "paralyzed": 89,
+   "rank": 51
+  },
+  {
+   "id": 10063,
+   "name": "Mega Latios",
+   "base": 110,
+   "noInvest": 130,
+   "maxPlus": 178,
+   "max": 162,
+   "min": 117,
+   "scarf": 267,
+   "tailwind": 356,
+   "paralyzed": 89,
+   "rank": 51
   },
   {
    "id": 10068,
@@ -702,7 +793,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10076,
@@ -715,7 +806,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10100,
@@ -728,7 +819,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10152,
@@ -741,7 +832,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10239,
@@ -754,7 +845,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10284,
@@ -767,7 +858,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10304,
@@ -780,7 +871,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 10308,
@@ -793,7 +884,7 @@
    "scarf": 267,
    "tailwind": 356,
    "paralyzed": 89,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": 695,
@@ -806,7 +897,7 @@
    "scarf": 265,
    "tailwind": 354,
    "paralyzed": 88,
-   "rank": 62
+   "rank": 69
   },
   {
    "id": 10104,
@@ -819,7 +910,7 @@
    "scarf": 265,
    "tailwind": 354,
    "paralyzed": 88,
-   "rank": 62
+   "rank": 69
   },
   {
    "id": 392,
@@ -832,7 +923,46 @@
    "scarf": 264,
    "tailwind": 352,
    "paralyzed": 88,
-   "rank": 64
+   "rank": 71
+  },
+  {
+   "id": 638,
+   "name": "Cobalion",
+   "base": 108,
+   "noInvest": 128,
+   "maxPlus": 176,
+   "max": 160,
+   "min": 115,
+   "scarf": 264,
+   "tailwind": 352,
+   "paralyzed": 88,
+   "rank": 71
+  },
+  {
+   "id": 639,
+   "name": "Terrakion",
+   "base": 108,
+   "noInvest": 128,
+   "maxPlus": 176,
+   "max": 160,
+   "min": 115,
+   "scarf": 264,
+   "tailwind": 352,
+   "paralyzed": 88,
+   "rank": 71
+  },
+  {
+   "id": 640,
+   "name": "Virizion",
+   "base": 108,
+   "noInvest": 128,
+   "maxPlus": 176,
+   "max": 160,
+   "min": 115,
+   "scarf": 264,
+   "tailwind": 352,
+   "paralyzed": 88,
+   "rank": 71
   },
   {
    "id": 510,
@@ -845,7 +975,7 @@
    "scarf": 259,
    "tailwind": 346,
    "paralyzed": 86,
-   "rank": 65
+   "rank": 75
   },
   {
    "id": 668,
@@ -858,7 +988,7 @@
    "scarf": 259,
    "tailwind": 346,
    "paralyzed": 86,
-   "rank": 65
+   "rank": 75
   },
   {
    "id": 310,
@@ -871,7 +1001,7 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
   },
   {
    "id": 428,
@@ -884,7 +1014,7 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
   },
   {
    "id": 571,
@@ -897,7 +1027,20 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
+  },
+  {
+   "id": 615,
+   "name": "Cryogonal",
+   "base": 105,
+   "noInvest": 125,
+   "maxPlus": 172,
+   "max": 157,
+   "min": 112,
+   "scarf": 258,
+   "tailwind": 344,
+   "paralyzed": 86,
+   "rank": 77
   },
   {
    "id": 923,
@@ -910,7 +1053,7 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
   },
   {
    "id": 956,
@@ -923,7 +1066,7 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
   },
   {
    "id": 10040,
@@ -936,7 +1079,7 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
   },
   {
    "id": 10070,
@@ -949,7 +1092,7 @@
    "scarf": 258,
    "tailwind": 344,
    "paralyzed": 86,
-   "rank": 67
+   "rank": 77
   },
   {
    "id": 655,
@@ -962,7 +1105,7 @@
    "scarf": 256,
    "tailwind": 342,
    "paralyzed": 85,
-   "rank": 74
+   "rank": 85
   },
   {
    "id": 678,
@@ -975,7 +1118,7 @@
    "scarf": 256,
    "tailwind": 342,
    "paralyzed": 85,
-   "rank": 74
+   "rank": 85
   },
   {
    "id": 10025,
@@ -988,7 +1131,7 @@
    "scarf": 256,
    "tailwind": 342,
    "paralyzed": 85,
-   "rank": 74
+   "rank": 85
   },
   {
    "id": 587,
@@ -1001,7 +1144,7 @@
    "scarf": 255,
    "tailwind": 340,
    "paralyzed": 85,
-   "rank": 77
+   "rank": 88
   },
   {
    "id": 10287,
@@ -1014,7 +1157,7 @@
    "scarf": 255,
    "tailwind": 340,
    "paralyzed": 85,
-   "rank": 77
+   "rank": 88
   },
   {
    "id": 445,
@@ -1027,7 +1170,7 @@
    "scarf": 253,
    "tailwind": 338,
    "paralyzed": 84,
-   "rank": 79
+   "rank": 90
   },
   {
    "id": 676,
@@ -1040,7 +1183,7 @@
    "scarf": 253,
    "tailwind": 338,
    "paralyzed": 84,
-   "rank": 79
+   "rank": 90
   },
   {
    "id": 10296,
@@ -1053,7 +1196,7 @@
    "scarf": 253,
    "tailwind": 338,
    "paralyzed": 84,
-   "rank": 79
+   "rank": 90
   },
   {
    "id": 18,
@@ -1066,7 +1209,7 @@
    "scarf": 252,
    "tailwind": 336,
    "paralyzed": 84,
-   "rank": 82
+   "rank": 93
   },
   {
    "id": 512,
@@ -1079,7 +1222,7 @@
    "scarf": 252,
    "tailwind": 336,
    "paralyzed": 84,
-   "rank": 82
+   "rank": 93
   },
   {
    "id": 514,
@@ -1092,7 +1235,7 @@
    "scarf": 252,
    "tailwind": 336,
    "paralyzed": 84,
-   "rank": 82
+   "rank": 93
   },
   {
    "id": 516,
@@ -1105,7 +1248,7 @@
    "scarf": 252,
    "tailwind": 336,
    "paralyzed": 84,
-   "rank": 82
+   "rank": 93
   },
   {
    "id": 702,
@@ -1118,7 +1261,7 @@
    "scarf": 252,
    "tailwind": 336,
    "paralyzed": 84,
-   "rank": 82
+   "rank": 93
   },
   {
    "id": 10321,
@@ -1131,7 +1274,7 @@
    "scarf": 252,
    "tailwind": 336,
    "paralyzed": 84,
-   "rank": 82
+   "rank": 93
   },
   {
    "id": 6,
@@ -1144,7 +1287,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 38,
@@ -1157,7 +1300,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 157,
@@ -1170,7 +1313,20 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
+  },
+  {
+   "id": 330,
+   "name": "Flygon",
+   "base": 100,
+   "noInvest": 120,
+   "maxPlus": 167,
+   "max": 152,
+   "min": 108,
+   "scarf": 250,
+   "tailwind": 334,
+   "paralyzed": 83,
+   "rank": 99
   },
   {
    "id": 373,
@@ -1183,7 +1339,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 398,
@@ -1196,7 +1352,20 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
+  },
+  {
+   "id": 486,
+   "name": "Regigigas",
+   "base": 100,
+   "noInvest": 120,
+   "maxPlus": 167,
+   "max": 152,
+   "min": 108,
+   "scarf": 250,
+   "tailwind": 334,
+   "paralyzed": 83,
+   "rank": 99
   },
   {
    "id": 637,
@@ -1209,7 +1378,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 964,
@@ -1222,7 +1391,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10034,
@@ -1235,7 +1404,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10035,
@@ -1248,7 +1417,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10039,
@@ -1261,7 +1430,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10050,
@@ -1274,7 +1443,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10051,
@@ -1287,7 +1456,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10054,
@@ -1300,7 +1469,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10074,
@@ -1313,7 +1482,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10250,
@@ -1326,7 +1495,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10251,
@@ -1339,7 +1508,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10252,
@@ -1352,7 +1521,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10256,
@@ -1365,7 +1534,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10281,
@@ -1378,7 +1547,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10303,
@@ -1391,7 +1560,7 @@
    "scarf": 250,
    "tailwind": 334,
    "paralyzed": 83,
-   "rank": 88
+   "rank": 99
   },
   {
    "id": 10030,
@@ -1404,7 +1573,7 @@
    "scarf": 249,
    "tailwind": 332,
    "paralyzed": 83,
-   "rank": 108
+   "rank": 121
   },
   {
    "id": 635,
@@ -1417,7 +1586,7 @@
    "scarf": 247,
    "tailwind": 330,
    "paralyzed": 82,
-   "rank": 109
+   "rank": 122
   },
   {
    "id": 877,
@@ -1430,7 +1599,7 @@
    "scarf": 244,
    "tailwind": 326,
    "paralyzed": 81,
-   "rank": 110
+   "rank": 123
   },
   {
    "id": 10187,
@@ -1443,7 +1612,7 @@
    "scarf": 244,
    "tailwind": 326,
    "paralyzed": 81,
-   "rank": 110
+   "rank": 123
   },
   {
    "id": 778,
@@ -1456,7 +1625,7 @@
    "scarf": 243,
    "tailwind": 324,
    "paralyzed": 81,
-   "rank": 112
+   "rank": 125
   },
   {
    "id": 59,
@@ -1469,7 +1638,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 229,
@@ -1482,7 +1651,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 319,
@@ -1495,7 +1664,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 470,
@@ -1508,7 +1677,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 472,
@@ -1521,7 +1690,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 876,
@@ -1534,7 +1703,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 10233,
@@ -1547,7 +1716,7 @@
    "scarf": 241,
    "tailwind": 322,
    "paralyzed": 80,
-   "rank": 113
+   "rank": 126
   },
   {
    "id": 959,
@@ -1560,7 +1729,7 @@
    "scarf": 240,
    "tailwind": 320,
    "paralyzed": 80,
-   "rank": 120
+   "rank": 133
   },
   {
    "id": 553,
@@ -1573,7 +1742,7 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
   },
   {
    "id": 931,
@@ -1586,7 +1755,7 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
   },
   {
    "id": 10058,
@@ -1599,7 +1768,7 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
   },
   {
    "id": 10061,
@@ -1612,7 +1781,7 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
   },
   {
    "id": 10260,
@@ -1625,7 +1794,7 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
   },
   {
    "id": 10261,
@@ -1638,7 +1807,7 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
   },
   {
    "id": 10262,
@@ -1651,7 +1820,46 @@
    "scarf": 237,
    "tailwind": 316,
    "paralyzed": 79,
-   "rank": 121
+   "rank": 134
+  },
+  {
+   "id": 10322,
+   "name": "Mega Tatsugiri Curly",
+   "base": 92,
+   "noInvest": 112,
+   "maxPlus": 158,
+   "max": 144,
+   "min": 100,
+   "scarf": 237,
+   "tailwind": 316,
+   "paralyzed": 79,
+   "rank": 134
+  },
+  {
+   "id": 10323,
+   "name": "Mega Tatsugiri Droopy",
+   "base": 92,
+   "noInvest": 112,
+   "maxPlus": 158,
+   "max": 144,
+   "min": 100,
+   "scarf": 237,
+   "tailwind": 316,
+   "paralyzed": 79,
+   "rank": 134
+  },
+  {
+   "id": 10324,
+   "name": "Mega Tatsugiri Stretchy",
+   "base": 92,
+   "noInvest": 112,
+   "maxPlus": 158,
+   "max": 144,
+   "min": 100,
+   "scarf": 237,
+   "tailwind": 316,
+   "paralyzed": 79,
+   "rank": 134
   },
   {
    "id": 479,
@@ -1664,7 +1872,7 @@
    "scarf": 235,
    "tailwind": 314,
    "paralyzed": 78,
-   "rank": 128
+   "rank": 144
   },
   {
    "id": 25,
@@ -1677,7 +1885,7 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
   },
   {
    "id": 115,
@@ -1690,7 +1898,7 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
   },
   {
    "id": 122,
@@ -1703,7 +1911,20 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
+  },
+  {
+   "id": 335,
+   "name": "Zangoose",
+   "base": 90,
+   "noInvest": 110,
+   "maxPlus": 156,
+   "max": 142,
+   "min": 99,
+   "scarf": 234,
+   "tailwind": 312,
+   "paralyzed": 78,
+   "rank": 145
   },
   {
    "id": 407,
@@ -1716,7 +1937,7 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
   },
   {
    "id": 448,
@@ -1729,7 +1950,20 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
+  },
+  {
+   "id": 474,
+   "name": "Porygon-Z",
+   "base": 90,
+   "noInvest": 110,
+   "maxPlus": 156,
+   "max": 142,
+   "min": 99,
+   "scarf": 234,
+   "tailwind": 312,
+   "paralyzed": 78,
+   "rank": 145
   },
   {
    "id": 828,
@@ -1742,7 +1976,20 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
+  },
+  {
+   "id": 973,
+   "name": "Flamigo",
+   "base": 90,
+   "noInvest": 110,
+   "maxPlus": 156,
+   "max": 142,
+   "min": 99,
+   "scarf": 234,
+   "tailwind": 312,
+   "paralyzed": 78,
+   "rank": 145
   },
   {
    "id": 979,
@@ -1755,7 +2002,7 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
   },
   {
    "id": 10230,
@@ -1768,7 +2015,7 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
   },
   {
    "id": 10291,
@@ -1781,7 +2028,7 @@
    "scarf": 234,
    "tailwind": 312,
    "paralyzed": 78,
-   "rank": 129
+   "rank": 145
   },
   {
    "id": 666,
@@ -1794,7 +2041,7 @@
    "scarf": 232,
    "tailwind": 310,
    "paralyzed": 77,
-   "rank": 138
+   "rank": 157
   },
   {
    "id": 530,
@@ -1807,7 +2054,7 @@
    "scarf": 231,
    "tailwind": 308,
    "paralyzed": 77,
-   "rank": 139
+   "rank": 158
   },
   {
    "id": 10297,
@@ -1820,7 +2067,7 @@
    "scarf": 231,
    "tailwind": 308,
    "paralyzed": 77,
-   "rank": 139
+   "rank": 158
   },
   {
    "id": 10298,
@@ -1833,7 +2080,7 @@
    "scarf": 231,
    "tailwind": 308,
    "paralyzed": 77,
-   "rank": 139
+   "rank": 158
   },
   {
    "id": 998,
@@ -1846,7 +2093,7 @@
    "scarf": 228,
    "tailwind": 304,
    "paralyzed": 76,
-   "rank": 142
+   "rank": 161
   },
   {
    "id": 10325,
@@ -1859,7 +2106,7 @@
    "scarf": 228,
    "tailwind": 304,
    "paralyzed": 76,
-   "rank": 142
+   "rank": 161
   },
   {
    "id": 970,
@@ -1872,7 +2119,7 @@
    "scarf": 226,
    "tailwind": 302,
    "paralyzed": 75,
-   "rank": 144
+   "rank": 163
   },
   {
    "id": 10008,
@@ -1885,7 +2132,7 @@
    "scarf": 226,
    "tailwind": 302,
    "paralyzed": 75,
-   "rank": 144
+   "rank": 163
   },
   {
    "id": 10009,
@@ -1898,7 +2145,7 @@
    "scarf": 226,
    "tailwind": 302,
    "paralyzed": 75,
-   "rank": 144
+   "rank": 163
   },
   {
    "id": 10010,
@@ -1911,7 +2158,7 @@
    "scarf": 226,
    "tailwind": 302,
    "paralyzed": 75,
-   "rank": 144
+   "rank": 163
   },
   {
    "id": 10011,
@@ -1924,7 +2171,7 @@
    "scarf": 226,
    "tailwind": 302,
    "paralyzed": 75,
-   "rank": 144
+   "rank": 163
   },
   {
    "id": 10012,
@@ -1937,7 +2184,7 @@
    "scarf": 226,
    "tailwind": 302,
    "paralyzed": 75,
-   "rank": 144
+   "rank": 163
   },
   {
    "id": 127,
@@ -1950,7 +2197,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 211,
@@ -1963,7 +2210,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 214,
@@ -1976,7 +2223,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 454,
@@ -1989,7 +2236,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 784,
@@ -2002,7 +2249,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 812,
@@ -2015,7 +2262,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 900,
@@ -2028,7 +2275,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 904,
@@ -2041,7 +2288,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 914,
@@ -2054,7 +2301,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 937,
@@ -2067,7 +2314,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 943,
@@ -2080,7 +2327,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 1018,
@@ -2093,7 +2340,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 10186,
@@ -2106,7 +2353,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 10236,
@@ -2119,7 +2366,7 @@
    "scarf": 225,
    "tailwind": 300,
    "paralyzed": 75,
-   "rank": 150
+   "rank": 169
   },
   {
    "id": 711,
@@ -2132,7 +2379,7 @@
    "scarf": 223,
    "tailwind": 298,
    "paralyzed": 74,
-   "rank": 164
+   "rank": 183
   },
   {
    "id": 1000,
@@ -2145,7 +2392,20 @@
    "scarf": 223,
    "tailwind": 298,
    "paralyzed": 74,
-   "rank": 164
+   "rank": 183
+  },
+  {
+   "id": 978,
+   "name": "Curly Tatsugiri",
+   "base": 82,
+   "noInvest": 102,
+   "maxPlus": 147,
+   "max": 134,
+   "min": 91,
+   "scarf": 220,
+   "tailwind": 294,
+   "paralyzed": 73,
+   "rank": 185
   },
   {
    "id": 10126,
@@ -2158,7 +2418,33 @@
    "scarf": 220,
    "tailwind": 294,
    "paralyzed": 73,
-   "rank": 166
+   "rank": 185
+  },
+  {
+   "id": 10258,
+   "name": "Droopy Tatsugiri",
+   "base": 82,
+   "noInvest": 102,
+   "maxPlus": 147,
+   "max": 134,
+   "min": 91,
+   "scarf": 220,
+   "tailwind": 294,
+   "paralyzed": 73,
+   "rank": 185
+  },
+  {
+   "id": 10259,
+   "name": "Stretchy Tatsugiri",
+   "base": 82,
+   "noInvest": 102,
+   "maxPlus": 147,
+   "max": 134,
+   "min": 91,
+   "scarf": 220,
+   "tailwind": 294,
+   "paralyzed": 73,
+   "rank": 185
   },
   {
    "id": 130,
@@ -2171,7 +2457,7 @@
    "scarf": 219,
    "tailwind": 292,
    "paralyzed": 73,
-   "rank": 167
+   "rank": 189
   },
   {
    "id": 350,
@@ -2184,7 +2470,7 @@
    "scarf": 219,
    "tailwind": 292,
    "paralyzed": 73,
-   "rank": 167
+   "rank": 189
   },
   {
    "id": 10041,
@@ -2197,7 +2483,7 @@
    "scarf": 219,
    "tailwind": 292,
    "paralyzed": 73,
-   "rank": 167
+   "rank": 189
   },
   {
    "id": 3,
@@ -2210,7 +2496,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 24,
@@ -2223,7 +2509,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 149,
@@ -2236,7 +2522,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 154,
@@ -2249,7 +2535,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 257,
@@ -2262,7 +2548,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 282,
@@ -2275,7 +2561,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 308,
@@ -2288,7 +2574,20 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
+  },
+  {
+   "id": 326,
+   "name": "Grumpig",
+   "base": 80,
+   "noInvest": 100,
+   "maxPlus": 145,
+   "max": 132,
+   "min": 90,
+   "scarf": 217,
+   "tailwind": 290,
+   "paralyzed": 72,
+   "rank": 192
   },
   {
    "id": 334,
@@ -2301,7 +2600,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 362,
@@ -2314,7 +2613,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 473,
@@ -2327,7 +2626,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 475,
@@ -2340,7 +2639,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 609,
@@ -2353,7 +2652,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 706,
@@ -2366,7 +2665,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 766,
@@ -2379,7 +2678,20 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
+  },
+  {
+   "id": 895,
+   "name": "Regidrago",
+   "base": 80,
+   "noInvest": 100,
+   "maxPlus": 145,
+   "max": 132,
+   "min": 90,
+   "scarf": 217,
+   "tailwind": 290,
+   "paralyzed": 72,
+   "rank": 192
   },
   {
    "id": 10033,
@@ -2392,7 +2704,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 10067,
@@ -2405,7 +2717,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 10282,
@@ -2418,7 +2730,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 10290,
@@ -2431,7 +2743,7 @@
    "scarf": 217,
    "tailwind": 290,
    "paralyzed": 72,
-   "rank": 170
+   "rank": 192
   },
   {
    "id": 584,
@@ -2444,7 +2756,7 @@
    "scarf": 216,
    "tailwind": 288,
    "paralyzed": 72,
-   "rank": 188
+   "rank": 212
   },
   {
    "id": 9,
@@ -2457,7 +2769,7 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
   },
   {
    "id": 160,
@@ -2470,7 +2782,7 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
   },
   {
    "id": 660,
@@ -2483,7 +2795,7 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
   },
   {
    "id": 902,
@@ -2496,7 +2808,7 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
   },
   {
    "id": 10036,
@@ -2509,7 +2821,7 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
   },
   {
    "id": 10248,
@@ -2522,7 +2834,7 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
   },
   {
    "id": 10283,
@@ -2535,7 +2847,20 @@
    "scarf": 214,
    "tailwind": 286,
    "paralyzed": 71,
-   "rank": 189
+   "rank": 213
+  },
+  {
+   "id": 485,
+   "name": "Heatran",
+   "base": 77,
+   "noInvest": 97,
+   "maxPlus": 141,
+   "max": 129,
+   "min": 87,
+   "scarf": 211,
+   "tailwind": 282,
+   "paralyzed": 70,
+   "rank": 220
   },
   {
    "id": 505,
@@ -2548,7 +2873,7 @@
    "scarf": 211,
    "tailwind": 282,
    "paralyzed": 70,
-   "rank": 196
+   "rank": 220
   },
   {
    "id": 15,
@@ -2561,7 +2886,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 359,
@@ -2574,7 +2899,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 569,
@@ -2587,7 +2912,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 671,
@@ -2600,7 +2925,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 707,
@@ -2613,7 +2938,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 849,
@@ -2626,7 +2951,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 870,
@@ -2639,7 +2964,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 936,
@@ -2652,7 +2977,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 952,
@@ -2665,7 +2990,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 10046,
@@ -2678,7 +3003,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 10047,
@@ -2691,7 +3016,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 10056,
@@ -2704,7 +3029,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 10184,
@@ -2717,7 +3042,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 10286,
@@ -2730,7 +3055,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 10320,
@@ -2743,7 +3068,7 @@
    "scarf": 208,
    "tailwind": 278,
    "paralyzed": 69,
-   "rank": 197
+   "rank": 222
   },
   {
    "id": 687,
@@ -2756,7 +3081,7 @@
    "scarf": 205,
    "tailwind": 274,
    "paralyzed": 68,
-   "rank": 212
+   "rank": 237
   },
   {
    "id": 685,
@@ -2769,7 +3094,7 @@
    "scarf": 204,
    "tailwind": 272,
    "paralyzed": 68,
-   "rank": 213
+   "rank": 238
   },
   {
    "id": 763,
@@ -2782,7 +3107,7 @@
    "scarf": 204,
    "tailwind": 272,
    "paralyzed": 68,
-   "rank": 213
+   "rank": 238
   },
   {
    "id": 697,
@@ -2795,7 +3120,7 @@
    "scarf": 202,
    "tailwind": 270,
    "paralyzed": 67,
-   "rank": 215
+   "rank": 240
   },
   {
    "id": 844,
@@ -2808,7 +3133,7 @@
    "scarf": 202,
    "tailwind": 270,
    "paralyzed": 67,
-   "rank": 215
+   "rank": 240
   },
   {
    "id": 10049,
@@ -2821,7 +3146,7 @@
    "scarf": 202,
    "tailwind": 270,
    "paralyzed": 67,
-   "rank": 215
+   "rank": 240
   },
   {
    "id": 71,
@@ -2834,7 +3159,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 186,
@@ -2847,7 +3172,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 227,
@@ -2860,7 +3185,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 351,
@@ -2873,7 +3198,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 376,
@@ -2886,7 +3211,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 405,
@@ -2899,7 +3224,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 503,
@@ -2912,7 +3237,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 724,
@@ -2925,7 +3250,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 841,
@@ -2938,7 +3263,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 855,
@@ -2951,7 +3276,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 866,
@@ -2964,7 +3289,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 1013,
@@ -2977,7 +3302,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10013,
@@ -2990,7 +3315,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10014,
@@ -3003,7 +3328,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10015,
@@ -3016,7 +3341,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10064,
@@ -3029,7 +3354,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10278,
@@ -3042,7 +3367,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10279,
@@ -3055,7 +3380,7 @@
    "scarf": 201,
    "tailwind": 268,
    "paralyzed": 67,
-   "rank": 218
+   "rank": 243
   },
   {
    "id": 10031,
@@ -3068,7 +3393,7 @@
    "scarf": 199,
    "tailwind": 266,
    "paralyzed": 66,
-   "rank": 236
+   "rank": 261
   },
   {
    "id": 673,
@@ -3081,7 +3406,7 @@
    "scarf": 198,
    "tailwind": 264,
    "paralyzed": 66,
-   "rank": 237
+   "rank": 262
   },
   {
    "id": 689,
@@ -3094,7 +3419,7 @@
    "scarf": 198,
    "tailwind": 264,
    "paralyzed": 66,
-   "rank": 237
+   "rank": 262
   },
   {
    "id": 972,
@@ -3107,7 +3432,7 @@
    "scarf": 198,
    "tailwind": 264,
    "paralyzed": 66,
-   "rank": 237
+   "rank": 262
   },
   {
    "id": 10289,
@@ -3120,7 +3445,7 @@
    "scarf": 198,
    "tailwind": 264,
    "paralyzed": 66,
-   "rank": 237
+   "rank": 262
   },
   {
    "id": 823,
@@ -3133,7 +3458,20 @@
    "scarf": 195,
    "tailwind": 260,
    "paralyzed": 65,
-   "rank": 241
+   "rank": 266
+  },
+  {
+   "id": 10311,
+   "name": "Mega Heatran",
+   "base": 67,
+   "noInvest": 87,
+   "maxPlus": 130,
+   "max": 119,
+   "min": 78,
+   "scarf": 195,
+   "tailwind": 260,
+   "paralyzed": 65,
+   "rank": 266
   },
   {
    "id": 911,
@@ -3146,7 +3484,7 @@
    "scarf": 193,
    "tailwind": 258,
    "paralyzed": 64,
-   "rank": 242
+   "rank": 268
   },
   {
    "id": 134,
@@ -3159,7 +3497,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 136,
@@ -3172,7 +3510,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 197,
@@ -3185,7 +3523,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 212,
@@ -3198,7 +3536,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 279,
@@ -3211,7 +3549,20 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
+  },
+  {
+   "id": 336,
+   "name": "Seviper",
+   "base": 65,
+   "noInvest": 85,
+   "maxPlus": 128,
+   "max": 117,
+   "min": 76,
+   "scarf": 192,
+   "tailwind": 256,
+   "paralyzed": 64,
+   "rank": 269
   },
   {
    "id": 354,
@@ -3224,7 +3575,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 358,
@@ -3237,7 +3588,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 471,
@@ -3250,7 +3601,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 500,
@@ -3263,7 +3614,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 865,
@@ -3276,7 +3627,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 899,
@@ -3289,7 +3640,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 968,
@@ -3302,7 +3653,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 10306,
@@ -3315,7 +3666,7 @@
    "scarf": 192,
    "tailwind": 256,
    "paralyzed": 64,
-   "rank": 243
+   "rank": 269
   },
   {
    "id": 652,
@@ -3328,7 +3679,7 @@
    "scarf": 190,
    "tailwind": 254,
    "paralyzed": 63,
-   "rank": 256
+   "rank": 283
   },
   {
    "id": 869,
@@ -3341,7 +3692,7 @@
    "scarf": 190,
    "tailwind": 254,
    "paralyzed": 63,
-   "rank": 256
+   "rank": 283
   },
   {
    "id": 10288,
@@ -3354,7 +3705,7 @@
    "scarf": 187,
    "tailwind": 250,
    "paralyzed": 62,
-   "rank": 258
+   "rank": 285
   },
   {
    "id": 248,
@@ -3367,7 +3718,7 @@
    "scarf": 186,
    "tailwind": 248,
    "paralyzed": 62,
-   "rank": 259
+   "rank": 286
   },
   {
    "id": 36,
@@ -3380,7 +3731,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 83,
@@ -3393,7 +3744,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 260,
@@ -3406,7 +3757,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 395,
@@ -3419,7 +3770,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 460,
@@ -3432,7 +3783,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 681,
@@ -3445,7 +3796,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 700,
@@ -3458,7 +3809,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 727,
@@ -3471,7 +3822,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 730,
@@ -3484,7 +3835,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 733,
@@ -3497,7 +3848,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 765,
@@ -3510,7 +3861,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 861,
@@ -3523,7 +3874,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 981,
@@ -3536,7 +3887,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 10026,
@@ -3549,7 +3900,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 10242,
@@ -3562,7 +3913,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 10244,
@@ -3575,7 +3926,7 @@
    "scarf": 184,
    "tailwind": 246,
    "paralyzed": 61,
-   "rank": 260
+   "rank": 287
   },
   {
    "id": 693,
@@ -3588,7 +3939,7 @@
    "scarf": 183,
    "tailwind": 244,
    "paralyzed": 61,
-   "rank": 276
+   "rank": 303
   },
   {
    "id": 409,
@@ -3601,7 +3952,7 @@
    "scarf": 181,
    "tailwind": 242,
    "paralyzed": 60,
-   "rank": 277
+   "rank": 304
   },
   {
    "id": 560,
@@ -3614,7 +3965,7 @@
    "scarf": 181,
    "tailwind": 242,
    "paralyzed": 60,
-   "rank": 277
+   "rank": 304
   },
   {
    "id": 675,
@@ -3627,7 +3978,7 @@
    "scarf": 181,
    "tailwind": 242,
    "paralyzed": 60,
-   "rank": 277
+   "rank": 304
   },
   {
    "id": 699,
@@ -3640,7 +3991,7 @@
    "scarf": 181,
    "tailwind": 242,
    "paralyzed": 60,
-   "rank": 277
+   "rank": 304
   },
   {
    "id": 389,
@@ -3653,7 +4004,7 @@
    "scarf": 177,
    "tailwind": 236,
    "paralyzed": 59,
-   "rank": 281
+   "rank": 308
   },
   {
    "id": 709,
@@ -3666,7 +4017,7 @@
    "scarf": 177,
    "tailwind": 236,
    "paralyzed": 59,
-   "rank": 281
+   "rank": 308
   },
   {
    "id": 68,
@@ -3679,7 +4030,7 @@
    "scarf": 175,
    "tailwind": 234,
    "paralyzed": 58,
-   "rank": 283
+   "rank": 310
   },
   {
    "id": 181,
@@ -3692,7 +4043,7 @@
    "scarf": 175,
    "tailwind": 234,
    "paralyzed": 58,
-   "rank": 283
+   "rank": 310
   },
   {
    "id": 317,
@@ -3705,7 +4056,7 @@
    "scarf": 175,
    "tailwind": 234,
    "paralyzed": 58,
-   "rank": 283
+   "rank": 310
   },
   {
    "id": 623,
@@ -3718,7 +4069,7 @@
    "scarf": 175,
    "tailwind": 234,
    "paralyzed": 58,
-   "rank": 283
+   "rank": 310
   },
   {
    "id": 10313,
@@ -3731,7 +4082,7 @@
    "scarf": 175,
    "tailwind": 234,
    "paralyzed": 58,
-   "rank": 283
+   "rank": 310
   },
   {
    "id": 10032,
@@ -3744,7 +4095,7 @@
    "scarf": 174,
    "tailwind": 232,
    "paralyzed": 58,
-   "rank": 288
+   "rank": 315
   },
   {
    "id": 45,
@@ -3757,7 +4108,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 184,
@@ -3770,7 +4121,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 302,
@@ -3783,7 +4134,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 303,
@@ -3796,7 +4147,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 306,
@@ -3809,7 +4160,46 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
+  },
+  {
+   "id": 377,
+   "name": "Regirock",
+   "base": 50,
+   "noInvest": 70,
+   "maxPlus": 112,
+   "max": 102,
+   "min": 63,
+   "scarf": 168,
+   "tailwind": 224,
+   "paralyzed": 56,
+   "rank": 316
+  },
+  {
+   "id": 378,
+   "name": "Regice",
+   "base": 50,
+   "noInvest": 70,
+   "maxPlus": 112,
+   "max": 102,
+   "min": 63,
+   "scarf": 168,
+   "tailwind": 224,
+   "paralyzed": 56,
+   "rank": 316
+  },
+  {
+   "id": 379,
+   "name": "Registeel",
+   "base": 50,
+   "noInvest": 70,
+   "maxPlus": 112,
+   "max": 102,
+   "min": 63,
+   "scarf": 168,
+   "tailwind": 224,
+   "paralyzed": 56,
+   "rank": 316
   },
   {
    "id": 531,
@@ -3822,7 +4212,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 604,
@@ -3835,7 +4225,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 614,
@@ -3848,7 +4238,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 863,
@@ -3861,7 +4251,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 983,
@@ -3874,7 +4264,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 10052,
@@ -3887,7 +4277,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 10053,
@@ -3900,7 +4290,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 10069,
@@ -3913,7 +4303,7 @@
    "scarf": 168,
    "tailwind": 224,
    "paralyzed": 56,
-   "rank": 289
+   "rank": 316
   },
   {
    "id": 132,
@@ -3926,7 +4316,7 @@
    "scarf": 165,
    "tailwind": 220,
    "paralyzed": 55,
-   "rank": 302
+   "rank": 332
   },
   {
    "id": 450,
@@ -3939,7 +4329,7 @@
    "scarf": 162,
    "tailwind": 216,
    "paralyzed": 54,
-   "rank": 303
+   "rank": 333
   },
   {
    "id": 40,
@@ -3952,7 +4342,7 @@
    "scarf": 159,
    "tailwind": 212,
    "paralyzed": 53,
-   "rank": 304
+   "rank": 334
   },
   {
    "id": 534,
@@ -3965,7 +4355,7 @@
    "scarf": 159,
    "tailwind": 212,
    "paralyzed": 53,
-   "rank": 304
+   "rank": 334
   },
   {
    "id": 939,
@@ -3978,7 +4368,7 @@
    "scarf": 159,
    "tailwind": 212,
    "paralyzed": 53,
-   "rank": 304
+   "rank": 334
   },
   {
    "id": 10045,
@@ -3991,7 +4381,7 @@
    "scarf": 159,
    "tailwind": 212,
    "paralyzed": 53,
-   "rank": 304
+   "rank": 334
   },
   {
    "id": 691,
@@ -4004,7 +4394,7 @@
    "scarf": 157,
    "tailwind": 210,
    "paralyzed": 52,
-   "rank": 308
+   "rank": 338
   },
   {
    "id": 1019,
@@ -4017,7 +4407,7 @@
    "scarf": 157,
    "tailwind": 210,
    "paralyzed": 52,
-   "rank": 308
+   "rank": 338
   },
   {
    "id": 10292,
@@ -4030,7 +4420,7 @@
    "scarf": 157,
    "tailwind": 210,
    "paralyzed": 52,
-   "rank": 308
+   "rank": 338
   },
   {
    "id": 10299,
@@ -4043,7 +4433,7 @@
    "scarf": 157,
    "tailwind": 210,
    "paralyzed": 52,
-   "rank": 308
+   "rank": 338
   },
   {
    "id": 740,
@@ -4056,7 +4446,7 @@
    "scarf": 156,
    "tailwind": 208,
    "paralyzed": 52,
-   "rank": 312
+   "rank": 342
   },
   {
    "id": 752,
@@ -4069,7 +4459,7 @@
    "scarf": 154,
    "tailwind": 206,
    "paralyzed": 51,
-   "rank": 313
+   "rank": 343
   },
   {
    "id": 853,
@@ -4082,7 +4472,7 @@
    "scarf": 154,
    "tailwind": 206,
    "paralyzed": 51,
-   "rank": 313
+   "rank": 343
   },
   {
    "id": 168,
@@ -4095,7 +4485,7 @@
    "scarf": 151,
    "tailwind": 202,
    "paralyzed": 50,
-   "rank": 315
+   "rank": 345
   },
   {
    "id": 205,
@@ -4108,7 +4498,7 @@
    "scarf": 151,
    "tailwind": 202,
    "paralyzed": 50,
-   "rank": 315
+   "rank": 345
   },
   {
    "id": 323,
@@ -4121,7 +4511,20 @@
    "scarf": 151,
    "tailwind": 202,
    "paralyzed": 50,
-   "rank": 315
+   "rank": 345
+  },
+  {
+   "id": 352,
+   "name": "Kecleon",
+   "base": 40,
+   "noInvest": 60,
+   "maxPlus": 101,
+   "max": 92,
+   "min": 54,
+   "scarf": 151,
+   "tailwind": 202,
+   "paralyzed": 50,
+   "rank": 345
   },
   {
    "id": 464,
@@ -4134,7 +4537,7 @@
    "scarf": 151,
    "tailwind": 202,
    "paralyzed": 50,
-   "rank": 315
+   "rank": 345
   },
   {
    "id": 768,
@@ -4147,7 +4550,7 @@
    "scarf": 151,
    "tailwind": 202,
    "paralyzed": 50,
-   "rank": 315
+   "rank": 345
   },
   {
    "id": 10316,
@@ -4160,7 +4563,7 @@
    "scarf": 151,
    "tailwind": 202,
    "paralyzed": 50,
-   "rank": 315
+   "rank": 345
   },
   {
    "id": 930,
@@ -4173,7 +4576,7 @@
    "scarf": 150,
    "tailwind": 200,
    "paralyzed": 50,
-   "rank": 321
+   "rank": 352
   },
   {
    "id": 10243,
@@ -4186,7 +4589,7 @@
    "scarf": 148,
    "tailwind": 198,
    "paralyzed": 49,
-   "rank": 322
+   "rank": 353
   },
   {
    "id": 780,
@@ -4199,7 +4602,7 @@
    "scarf": 144,
    "tailwind": 192,
    "paralyzed": 48,
-   "rank": 323
+   "rank": 354
   },
   {
    "id": 10302,
@@ -4212,7 +4615,7 @@
    "scarf": 144,
    "tailwind": 192,
    "paralyzed": 48,
-   "rank": 323
+   "rank": 354
   },
   {
    "id": 442,
@@ -4225,7 +4628,7 @@
    "scarf": 142,
    "tailwind": 190,
    "paralyzed": 47,
-   "rank": 325
+   "rank": 356
   },
   {
    "id": 748,
@@ -4238,7 +4641,7 @@
    "scarf": 142,
    "tailwind": 190,
    "paralyzed": 47,
-   "rank": 325
+   "rank": 356
   },
   {
    "id": 750,
@@ -4251,7 +4654,7 @@
    "scarf": 142,
    "tailwind": 190,
    "paralyzed": 47,
-   "rank": 325
+   "rank": 356
   },
   {
    "id": 934,
@@ -4264,7 +4667,20 @@
    "scarf": 142,
    "tailwind": 190,
    "paralyzed": 47,
-   "rank": 325
+   "rank": 356
+  },
+  {
+   "id": 977,
+   "name": "Dondozo",
+   "base": 35,
+   "noInvest": 55,
+   "maxPlus": 95,
+   "max": 87,
+   "min": 49,
+   "scarf": 142,
+   "tailwind": 190,
+   "paralyzed": 47,
+   "rank": 356
   },
   {
    "id": 10315,
@@ -4277,7 +4693,7 @@
    "scarf": 139,
    "tailwind": 186,
    "paralyzed": 46,
-   "rank": 329
+   "rank": 361
   },
   {
    "id": 618,
@@ -4290,7 +4706,7 @@
    "scarf": 138,
    "tailwind": 184,
    "paralyzed": 46,
-   "rank": 330
+   "rank": 362
   },
   {
    "id": 10180,
@@ -4303,7 +4719,7 @@
    "scarf": 138,
    "tailwind": 184,
    "paralyzed": 46,
-   "rank": 330
+   "rank": 362
   },
   {
    "id": 80,
@@ -4316,7 +4732,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 143,
@@ -4329,7 +4745,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 199,
@@ -4342,7 +4758,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 208,
@@ -4355,7 +4771,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 411,
@@ -4368,7 +4784,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 563,
@@ -4381,7 +4797,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 579,
@@ -4394,7 +4810,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 842,
@@ -4407,7 +4823,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 867,
@@ -4420,7 +4836,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 10060,
@@ -4433,7 +4849,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 10071,
@@ -4446,7 +4862,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 10072,
@@ -4459,7 +4875,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 10165,
@@ -4472,7 +4888,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 10172,
@@ -4485,7 +4901,7 @@
    "scarf": 135,
    "tailwind": 180,
    "paralyzed": 45,
-   "rank": 332
+   "rank": 364
   },
   {
    "id": 518,
@@ -4498,7 +4914,7 @@
    "scarf": 133,
    "tailwind": 178,
    "paralyzed": 44,
-   "rank": 346
+   "rank": 378
   },
   {
    "id": 683,
@@ -4511,7 +4927,7 @@
    "scarf": 133,
    "tailwind": 178,
    "paralyzed": 44,
-   "rank": 346
+   "rank": 378
   },
   {
    "id": 858,
@@ -4524,7 +4940,7 @@
    "scarf": 133,
    "tailwind": 178,
    "paralyzed": 44,
-   "rank": 346
+   "rank": 378
   },
   {
    "id": 713,
@@ -4537,7 +4953,7 @@
    "scarf": 132,
    "tailwind": 176,
    "paralyzed": 44,
-   "rank": 349
+   "rank": 381
   },
   {
    "id": 324,
@@ -4550,7 +4966,7 @@
    "scarf": 118,
    "tailwind": 158,
    "paralyzed": 39,
-   "rank": 350
+   "rank": 382
   },
   {
    "id": 10066,
@@ -4563,7 +4979,7 @@
    "scarf": 118,
    "tailwind": 158,
    "paralyzed": 39,
-   "rank": 350
+   "rank": 382
   },
   {
    "id": 10087,
@@ -4576,7 +4992,7 @@
    "scarf": 118,
    "tailwind": 158,
    "paralyzed": 39,
-   "rank": 350
+   "rank": 382
   },
   {
    "id": 871,
@@ -4589,7 +5005,7 @@
    "scarf": 109,
    "tailwind": 146,
    "paralyzed": 36,
-   "rank": 353
+   "rank": 385
   }
  ]
 }

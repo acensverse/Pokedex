@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-09-09T06:05:05Z",
- "source": "projectpokemon/champout@a81fb93ddb6f",
+ "generatedAt": "2026-12-03T01:19:41Z",
+ "source": "projectpokemon/champout@046e6e6466e4",
  "pokemon": [
   {
    "id": 3,
@@ -1031,6 +1031,24 @@
    ]
   },
   {
+   "id": 326,
+   "name": "Grumpig",
+   "dex": 326,
+   "abilities": [
+    "thick-fat",
+    "own-tempo",
+    "gluttony"
+   ]
+  },
+  {
+   "id": 330,
+   "name": "Flygon",
+   "dex": 330,
+   "abilities": [
+    "levitate"
+   ]
+  },
+  {
    "id": 334,
    "name": "Altaria",
    "dex": 334,
@@ -1045,6 +1063,24 @@
    "dex": 334,
    "abilities": [
     "pixilate"
+   ]
+  },
+  {
+   "id": 335,
+   "name": "Zangoose",
+   "dex": 335,
+   "abilities": [
+    "immunity",
+    "toxic-boost"
+   ]
+  },
+  {
+   "id": 336,
+   "name": "Seviper",
+   "dex": 336,
+   "abilities": [
+    "shed-skin",
+    "infiltrator"
    ]
   },
   {
@@ -1087,6 +1123,15 @@
    "dex": 351,
    "abilities": [
     "forecast"
+   ]
+  },
+  {
+   "id": 352,
+   "name": "Kecleon",
+   "dex": 352,
+   "abilities": [
+    "color-change",
+    "protean"
    ]
   },
   {
@@ -1199,6 +1244,65 @@
    "dex": 376,
    "abilities": [
     "tough-claws"
+   ]
+  },
+  {
+   "id": 377,
+   "name": "Regirock",
+   "dex": 377,
+   "abilities": [
+    "clear-body",
+    "sturdy"
+   ]
+  },
+  {
+   "id": 378,
+   "name": "Regice",
+   "dex": 378,
+   "abilities": [
+    "clear-body",
+    "ice-body"
+   ]
+  },
+  {
+   "id": 379,
+   "name": "Registeel",
+   "dex": 379,
+   "abilities": [
+    "clear-body",
+    "light-metal"
+   ]
+  },
+  {
+   "id": 380,
+   "name": "Latias",
+   "dex": 380,
+   "abilities": [
+    "levitate"
+   ]
+  },
+  {
+   "id": 10062,
+   "name": "Mega Latias",
+   "dex": 380,
+   "abilities": [
+    "levitate"
+   ]
+  },
+  {
+   "id": 381,
+   "name": "Latios",
+   "dex": 381,
+   "abilities": [
+    "levitate"
+   ]
+  },
+  {
+   "id": 10063,
+   "name": "Mega Latios",
+   "dex": 381,
+   "abilities": [
+    "levitate"
    ]
   },
   {
@@ -1455,6 +1559,16 @@
    ]
   },
   {
+   "id": 474,
+   "name": "Porygon-Z",
+   "dex": 474,
+   "abilities": [
+    "adaptability",
+    "download",
+    "analytic"
+   ]
+  },
+  {
    "id": 475,
    "name": "Gallade",
    "dex": 475,
@@ -1535,6 +1649,31 @@
    "dex": 479,
    "abilities": [
     "levitate"
+   ]
+  },
+  {
+   "id": 485,
+   "name": "Heatran",
+   "dex": 485,
+   "abilities": [
+    "flash-fire",
+    "flame-body"
+   ]
+  },
+  {
+   "id": 10311,
+   "name": "Mega Heatran",
+   "dex": 485,
+   "abilities": [
+    "water-compaction"
+   ]
+  },
+  {
+   "id": 486,
+   "name": "Regigigas",
+   "dex": 486,
+   "abilities": [
+    "slow-start"
    ]
   },
   {
@@ -1848,6 +1987,14 @@
    ]
   },
   {
+   "id": 615,
+   "name": "Cryogonal",
+   "dex": 615,
+   "abilities": [
+    "levitate"
+   ]
+  },
+  {
    "id": 618,
    "name": "Stunfisk",
    "dex": 618,
@@ -1901,6 +2048,30 @@
    ]
   },
   {
+   "id": 638,
+   "name": "Cobalion",
+   "dex": 638,
+   "abilities": [
+    "justified"
+   ]
+  },
+  {
+   "id": 639,
+   "name": "Terrakion",
+   "dex": 639,
+   "abilities": [
+    "justified"
+   ]
+  },
+  {
+   "id": 640,
+   "name": "Virizion",
+   "dex": 640,
+   "abilities": [
+    "justified"
+   ]
+  },
+  {
    "id": 652,
    "name": "Chesnaught",
    "dex": 652,
@@ -1941,6 +2112,14 @@
    "abilities": [
     "torrent",
     "protean"
+   ]
+  },
+  {
+   "id": 10116,
+   "name": "Battle Bond Greninja",
+   "dex": 658,
+   "abilities": [
+    "battle-bond"
    ]
   },
   {
@@ -2822,6 +3001,22 @@
    ]
   },
   {
+   "id": 894,
+   "name": "Regieleki",
+   "dex": 894,
+   "abilities": [
+    "transistor"
+   ]
+  },
+  {
+   "id": 895,
+   "name": "Regidrago",
+   "dex": 895,
+   "abilities": [
+    "dragon-s-maw"
+   ]
+  },
+  {
    "id": 899,
    "name": "Wyrdeer",
    "dex": 899,
@@ -3036,6 +3231,16 @@
    ]
   },
   {
+   "id": 945,
+   "name": "Grafaiai",
+   "dex": 945,
+   "abilities": [
+    "unburden",
+    "poison-touch",
+    "prankster"
+   ]
+  },
+  {
    "id": 952,
    "name": "Scovillain",
    "dex": 952,
@@ -3122,6 +3327,77 @@
    "abilities": [
     "sand-rush",
     "fluffy"
+   ]
+  },
+  {
+   "id": 973,
+   "name": "Flamigo",
+   "dex": 973,
+   "abilities": [
+    "scrappy",
+    "tangled-feet",
+    "costar"
+   ]
+  },
+  {
+   "id": 977,
+   "name": "Dondozo",
+   "dex": 977,
+   "abilities": [
+    "unaware",
+    "oblivious",
+    "water-veil"
+   ]
+  },
+  {
+   "id": 978,
+   "name": "Curly Tatsugiri",
+   "dex": 978,
+   "abilities": [
+    "commander",
+    "storm-drain"
+   ]
+  },
+  {
+   "id": 10258,
+   "name": "Droopy Tatsugiri",
+   "dex": 978,
+   "abilities": [
+    "commander",
+    "storm-drain"
+   ]
+  },
+  {
+   "id": 10259,
+   "name": "Stretchy Tatsugiri",
+   "dex": 978,
+   "abilities": [
+    "commander",
+    "storm-drain"
+   ]
+  },
+  {
+   "id": 10322,
+   "name": "Mega Tatsugiri Curly",
+   "dex": 978,
+   "abilities": [
+    "special-order"
+   ]
+  },
+  {
+   "id": 10323,
+   "name": "Mega Tatsugiri Droopy",
+   "dex": 978,
+   "abilities": [
+    "special-order"
+   ]
+  },
+  {
+   "id": 10324,
+   "name": "Mega Tatsugiri Stretchy",
+   "dex": 978,
+   "abilities": [
+    "special-order"
    ]
   },
   {
@@ -3213,6 +3489,7 @@
   "Abomasite",
   "Absolite",
   "Absolite Z",
+  "Adrenaline Orb",
   "Aerodactylite",
   "Aggronite",
   "Air Balloon",
@@ -3220,6 +3497,7 @@
   "Altarianite",
   "Ampharosite",
   "Aspear Berry",
+  "Assault Vest",
   "Audinite",
   "Babiri Berry",
   "Banettite",
@@ -3244,7 +3522,9 @@
   "Chesto Berry",
   "Chilan Berry",
   "Chimechite",
+  "Choice Band",
   "Choice Scarf",
+  "Choice Specs",
   "Chople Berry",
   "Clefablite",
   "Coba Berry",
@@ -3265,6 +3545,7 @@
   "Fairy Feather",
   "Falinksite",
   "Feraligite",
+  "Flame Orb",
   "Floettite",
   "Focus Band",
   "Focus Sash",
@@ -3285,6 +3566,7 @@
   "Hard Stone",
   "Hawluchanite",
   "Heat Rock",
+  "Heatranite",
   "Heracronite",
   "Houndoominite",
   "Icy Rock",
@@ -3293,6 +3575,8 @@
   "Kasib Berry",
   "Kebia Berry",
   "King’s Rock",
+  "Latiasite",
+  "Latiosite",
   "Leek",
   "Leftovers",
   "Leppa Berry",
@@ -3315,6 +3599,7 @@
   "Metal Coat",
   "Metronome",
   "Miracle Seed",
+  "Mirror Herb",
   "Misty Seed",
   "Muscle Band",
   "Mystic Water",
@@ -3365,12 +3650,15 @@
   "Steelixite",
   "Swampertite",
   "Tanga Berry",
+  "Tatsugirinite",
   "Terrain Extender",
+  "Toxic Orb",
   "Twisted Spoon",
   "Tyranitarite",
   "Venusaurite",
   "Victreebelite",
   "Wacan Berry",
+  "Weakness Policy",
   "White Herb",
   "Wide Lens",
   "Wise Glasses",
